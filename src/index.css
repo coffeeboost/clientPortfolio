@@ -1,7 +1,42 @@
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-body {
-  @apply bg-gray-50 text-gray-800;
+@layer base {
+  body {
+    @apply bg-[radial-gradient(1200px_800px_at_80%_-10%,#1a245a33_0%,transparent_60%),radial-gradient(800px_600px_at_-10%_120%,#0e735722_0%,transparent_60%),bg] text-text leading-relaxed;
+  }
+}
+
+@layer components {
+  .container-page { @apply max-w-5xl mx-auto px-4 py-5; }
+  .chip { @apply bg-surface border border-[#2a3369] text-text px-3 py-1.5 rounded-full cursor-pointer; }
+  .chip-active { @apply bg-gradient-to-b from-[#22308a] to-[#19235c] border-[#3450a6]; }
+  .section { @apply mt-8; }
+  .section h3 { @apply text-xl mb-3; }
+  .muted { @apply text-[color:var(--muted,#a7b1d6)]; }
+
+  /* Flip card */
+  .card { perspective: 1000px; }
+  .card-inner { @apply relative w-full h-72 transition-transform duration-700 ease-[cubic-bezier(.2,.7,.2,1)]; transform-style: preserve-3d; }
+  .card-inner.flipped { transform: rotateY(180deg); }
+  .card-face { @apply absolute inset-0 rounded-xl p-4 border border-[#27306b] grid content-center gap-2; backface-visibility: hidden; }
+  .card-front { @apply bg-gradient-to-b from-[#12183a] to-[#0c1230]; }
+  .card-back { @apply bg-gradient-to-b from-[#0f1536] to-[#0b1230]; transform: rotateY(180deg); }
+  .btn { @apply bg-gradient-to-b from-[#1c2d7a] to-[#162359] border border-[#324799] text-slate-100 px-3 py-1.5 rounded-lg cursor-pointer; }
+  .btn-secondary { @apply bg-[#0f1a40]; }
+  .badge-img { @apply w-full max-h-32 md:max-h-40 object-contain opacity-95; }
+}
+
+/* Hover affordance */
+:root.has-hover .card-inner:hover { box-shadow: 0 0 0 4px #88b1ff44; }
+:root.has-hover .card-hint::after { content: ' • Click to flip'; }
+:root.no-hover .card-hint::after { content: ''; }
+:root.no-hover .read-more { display: inline-flex; }
+:root.has-hover .read-more { display: none; }
+.read-more { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card-inner { transition: none; }
 }

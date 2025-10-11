@@ -1,0 +1,99 @@
+{
+  "site": {
+    "name": "陳醫師（物理治療）",
+    "role": "物理治療師",
+    "tagline": "以實證為本，貼地關懷。"
+  },
+  "nav": {
+    "about": "關於",
+    "experience": "實習／工作經驗",
+    "certificates": "證書與培訓",
+    "contact": "聯絡"
+  },
+  "hero": {
+    "sub": "向下滾動，了解經驗同證書。"
+  },
+  "about": {
+    "title": "關於",
+    "body": "我係註冊物理治療師，主要處理肌骨同神經復康。透過徒手治療配合運動處方，幫助你安全自信地活動。"
+  },
+  "experience": {
+    "title": "臨床實習",
+    "items": [
+      {
+        "org": "Queensway Carleton 醫院",
+        "role": "住院神經科實習",
+        "dates": "2024年5–8月",
+        "desc": "支援中風同創傷性腦損傷病人，覆蓋急性至亞急性期嘅移動、平衡同日常生活訓練。",
+        "highlights": [
+          "跨專業會診",
+          "Berg 平衡量表",
+          "同病人訂立目標"
+        ]
+      },
+      {
+        "org": "Civic Sports 物理治療診所",
+        "role": "肌骨科門診實習",
+        "dates": "2024年1–4月",
+        "desc": "評估同治療常見運動創傷，包括扭傷、肩夾擊同腰痛。",
+        "highlights": [
+          "徒手治療",
+          "運動漸進計劃",
+          "重返運動安排"
+        ]
+      },
+      {
+        "org": "St. Vincent 復康中心",
+        "role": "老年復康實習",
+        "dates": "2023年9–12月",
+        "desc": "重點係防跌、髖部骨折後復康同安全步行訓練。",
+        "highlights": [
+          "六分鐘步行測試／TUG",
+          "照顧者教育",
+          "助行器配用"
+        ]
+      }
+    ]
+  },
+  "certificates": {
+    "title": "證書與培訓",
+    "cards": [
+      {
+        "title": "針灸乾針術 第一級",
+        "issuer": "Acme 物理治療學院",
+        "date": "2023",
+        "summary": "學習乾針安全同基本技巧，應用於常見肌骨區域。",
+        "details": "內容包括無菌程序、適應症／禁忌症，同頸椎、腰椎及下肢嘅臨床應用。",
+        "badge": "needle.svg"
+      },
+      {
+        "title": "前庭復康培訓",
+        "issuer": "Balance Lab 研究所",
+        "date": "2024",
+        "summary": "評估同處理良性陣發性位置性眩暈（BPPV）及前庭低功能。",
+        "details": "實操 Dix–Hallpike、Epley 同視線穩定訓練；識別中樞性徵象嘅鑑別。",
+        "badge": "vestibular.svg"
+      },
+      {
+        "title": "肩關節進階課程",
+        "issuer": "OrthoPlus 教育",
+        "date": "2024",
+        "summary": "以實證為本處理旋袖損傷同不穩定。",
+        "details": "系統化評估流程；漸進負重訓練模板同投擲運動回歸方案。",
+        "badge": "shoulder.svg"
+      }
+    ]
+  },
+  "contact": {
+    "title": "聯絡",
+    "email_label": "電郵",
+    "email": "hello@example.com",
+    "location_label": "地點",
+    "location": "渥太華"
+  },
+  "ui": {
+    "flip_hint": "點擊翻轉",
+    "read_more": "了解更多",
+    "flip_back": "返回"
+  }
+}

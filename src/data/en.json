@@ -1,0 +1,99 @@
+{
+  "site": {
+    "name": "Dr. Alex Chan, PT",
+    "role": "Physiotherapist",
+    "tagline": "Evidence-based rehab with a human touch."
+  },
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "certificates": "Certificates",
+    "contact": "Contact"
+  },
+  "hero": {
+    "sub": "Scroll to explore experience and certifications."
+  },
+  "about": {
+    "title": "About",
+    "body": "I'm a registered physiotherapist specializing in musculoskeletal and neuro rehabilitation. I combine hands-on therapy with exercise prescription to help people move with confidence."
+  },
+  "experience": {
+    "title": "Clinical Placements",
+    "items": [
+      {
+        "org": "Queensway Carleton Hospital",
+        "role": "Inpatient Neurology Placement",
+        "dates": "May–Aug 2024",
+        "desc": "Supported stroke and TBI patients through acute and sub-acute phases with mobility, balance and ADL retraining.",
+        "highlights": [
+          "Interdisciplinary rounds",
+          "Berg Balance Scale",
+          "Goal setting with patients"
+        ]
+      },
+      {
+        "org": "Civic Sports Physiotherapy Clinic",
+        "role": "MSK Outpatient Placement",
+        "dates": "Jan–Apr 2024",
+        "desc": "Assessed and treated common sports injuries including ankle sprains, shoulder impingement and low back pain.",
+        "highlights": [
+          "Manual therapy",
+          "Exercise progressions",
+          "Return-to-sport planning"
+        ]
+      },
+      {
+        "org": "St. Vincent Rehab Centre",
+        "role": "Geriatric Rehab Placement",
+        "dates": "Sep–Dec 2023",
+        "desc": "Focused on fall prevention, post-hip-fracture rehab and safe mobility training for older adults.",
+        "highlights": [
+          "6MWT & TUG",
+          "Caregiver education",
+          "Assistive device fitting"
+        ]
+      }
+    ]
+  },
+  "certificates": {
+    "title": "Certificates & Training",
+    "cards": [
+      {
+        "title": "Acupuncture Dry Needling (ADN) Level 1",
+        "issuer": "Acme Physio Academy",
+        "date": "2023",
+        "summary": "Foundational safety and technique for dry needling of common MSK regions.",
+        "details": "Covered sterile technique, indications/contraindications and clinical application for cervical, lumbar and lower limb regions.",
+        "badge": "needle.svg"
+      },
+      {
+        "title": "Vestibular Rehabilitation",
+        "issuer": "Balance Lab Institute",
+        "date": "2024",
+        "summary": "Assessment and treatment of BPPV and vestibular hypofunction.",
+        "details": "Hands-on training with Dix–Hallpike, Epley and gaze stabilization exercises; differential assessment for central signs.",
+        "badge": "vestibular.svg"
+      },
+      {
+        "title": "Advanced Shoulder Course",
+        "issuer": "OrthoPlus Education",
+        "date": "2024",
+        "summary": "Evidence-based management of rotator cuff and instability.",
+        "details": "Algorithmic approach to assessment; progressive loading templates and return-to-throw protocols.",
+        "badge": "shoulder.svg"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "email_label": "Email",
+    "email": "hello@example.com",
+    "location_label": "Location",
+    "location": "Ottawa, ON"
+  },
+  "ui": {
+    "flip_hint": "Click to flip",
+    "read_more": "Read more",
+    "flip_back": "Flip back"
+  }
+}
